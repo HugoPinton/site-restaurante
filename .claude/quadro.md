@@ -3,7 +3,7 @@
 Atualizado em: 2026-11-26
 
 ## Fontes da verdade
-- Git: repositório local em `C:\projetos\site-restaurante` (branch `main`). Sem remoto ainda (GitHub a decidir).
+- Git: https://github.com/HugoPinton/site-restaurante (público, branch `main`).
 - OpenSpec: `openspec/` (schema spec-driven).
 - Deploy: nenhum ainda (plano: GitHub Pages, ver SR6).
 
