@@ -12,6 +12,12 @@ Site de uma página só para um restaurante pequeno de comida caseira (nome de e
 - Endereço: gratuito (`hugopinton.github.io/site-restaurante`). Domínio próprio fica para depois.
 - Repositório: público no GitHub (conta HugoPinton).
 
+## Informações do restaurante (Hugo, 2026-12-03)
+- Self-service no local e entrega de quentinhas prontas.
+- Não abre no domingo.
+- **A confirmar com o dono:** churrasco na sexta e no sábado (o Hugo acha que sim), cardápio fixo ou variável, pratos, preços (por quilo ou por pessoa; tamanhos da quentinha), taxa, área e horário de entrega, horário de abertura, endereço, WhatsApp e permissão para usar nome e fotos.
+- Onde este plano fala em prato feito, marmitex ou churrasco na sexta e no sábado, vale o que está aqui.
+
 ## Decisões técnicas (e por quê)
 - **HTML + CSS + JavaScript puro, sem framework e sem instalação.** É o jeito mais simples de aprender e o GitHub Pages publica direto.
 - **Cardápio num arquivo de dados (`js/cardapio.js`)**, separado do HTML, para trocar pratos e preços sem mexer no layout. Arquivo `.js` (não `.json`) para abrir o site com dois cliques, sem servidor.
